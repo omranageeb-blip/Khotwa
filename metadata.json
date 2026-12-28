@@ -1,0 +1,8 @@
+{
+  "name": "خُطوة | Khotwa",
+  "description": "متجر أحذية طبية ورياضية مريحة في ليبيا مع توصيل لجميع المدن وضمان استرداد نقدي فوري خلال 24 ساعة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
